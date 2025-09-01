@@ -1,0 +1,14 @@
+{
+  "contact": {
+    "first_name": "Imię",
+    "last_name": "Nazwisko",
+    "email": "Email",
+    "phone_number": "Numer telefonu",
+    "save": "Zapisz",
+    "edit": "Edycja kontaktu",
+    "view": "Podgląd kontaktu",
+    "edit_successful": "Kontakt został pomyślnie zapisany",
+    "validation_failed": "Wystąpił błąd walidacji",
+    "invalid_phone_number": "Niepoprawny format numeru telefonu"
+  }
+}
